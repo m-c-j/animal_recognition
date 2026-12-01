@@ -1,0 +1,5 @@
+setuptools<81
+speciesnet
+opencv-python
+pandas
+openpyxl
