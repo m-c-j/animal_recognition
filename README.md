@@ -80,6 +80,7 @@ python speciesnet_video_app.py
 
 ## Jak korzystać z aplikacji
 
+<<<<<<< HEAD
 ### Tryb 1: Analiza filmów
 
 1. W polu **Folder z filmami** wskaż katalog z nagraniami.
@@ -117,6 +118,18 @@ Przeznaczony do folderów ze zdjęciami wykonywanymi seriami lub w różnych ods
 - Podczas pierwszej analizy w historii programu SpeciesNet jednorazowo pobiera wagi AI (~300 MB), co chwilowo zatrzymuje pasek postępu na 0%.
 - Analiza odbywa się w małych paczkach (po 4 obrazy), a pasek statusu na żywo pokazuje bieżący etap (wycinanie klatek / tworzenie filmu / postęp SpeciesNet) oraz liczniki wykryć `tak` / `inne` / `nie`.
 - Przycisk **■ Przerwij i zapisz** zatrzymuje pracę w ciągu kilku sekund po bieżącej paczce, usuwa niedokończony plik `.mp4` i zapisuje wszystkie dotąd ukończone wyniki do Excela.
+=======
+1. **Folder z filmami:** kliknij *Wybierz folder* i wskaż katalog z nagraniami.
+   - Obsługiwane formaty wideo: `.mp4`, `.avi`, `.mov`, `.mkv`, `.wmv`, `.m4v`.
+   - Inne pliki znajdujące się w tym folderze (np. pliki Excel, zdjęcia, dokumenty, podfoldery) są **automatycznie pomijane**.
+2. **Plik Excel (.xlsx):** ścieżka podpowiada się automatycznie jako `wyniki_speciesnet.xlsx` w folderze z filmami (możesz ją zmienić).
+3. **Parametry analizy:**
+   - Domyślne ustawienia (`Klatka co [sek]: 0.5`, `Min. pewność: 0.75`) są dobrane pod ok. 10-sekundowe filmy z małymi ssakami (~20 klatek na film).
+   - Przy bardzo szybkich przebiegach lub ciemnych nagraniach nocnych można obniżyć odstęp do `0.3` i pewność do `0.30`.
+   - Przy bardzo dużej liczbie filmów na słabszym laptopie zwiększenie odstępu do `1.0` skróci czas analizy o połowę.
+4. Kliknij **▶ Rozpocznij analizę**. Podczas pierwszej analizy w historii programu model pobierze wagi AI (~300 MB), co chwilowo zatrzyma pasek postępu na 0%.
+5. Przycisk **■ Przerwij i zapisz** zatrzymuje pracę po bieżącym filmie i zapisuje wszystkie uzyskane dotąd wyniki do Excela.
+>>>>>>> ef3e46dd290f0f2c418172b96d08c3c62677b8b5
 
 ---
 
@@ -149,5 +162,9 @@ Arkusz zawiera zamrożony nagłówek, włączony autofiltr, naturalne sortowanie
 
 - **Błąd: „Nie wykryto Pythona” (Windows):** Uruchom ponownie instalator Pythona i upewnij się, że zaznaczono opcję **„Add python.exe to PATH”**.
 - **Błąd: `ModuleNotFoundError: No module named '_tkinter'` (macOS):** Zainstaluj oficjalną wersję Pythona z `python.org` lub w Terminalu wykonaj `brew install python-tk@3.12` (dopasowując numer wersji), usuń folder `venv` i uruchom skrypt ponownie.
+<<<<<<< HEAD
 - **Zbyt wiele wyników `nie` przy małych ssakach:** Domyślny próg **Min. pewność = `0.75`** jest restrykcyjny. Obniż go w oknie aplikacji do `0.40`–`0.50` (a w Trybie 1 zmniejsz *Klatka co [sek]* do `0.3`–`0.5`).
 - **Analiza trwa długo:** Na laptopach bez dedykowanej karty graficznej NVIDIA (lub procesora Apple Silicon) obliczenia wykonuje procesor (CPU). W Trybie 1 zwiększenie parametru *Klatka co [sek]* proporcjonalnie skraca czas przetwarzania.
+=======
+- **Analiza trwa długo:** Na laptopach bez karty graficznej NVIDIA obliczenia wykonuje procesor (CPU). Zwiększenie parametru *Klatka co [sek]* proporcjonalnie przyspiesza przetwarzanie.
+>>>>>>> ef3e46dd290f0f2c418172b96d08c3c62677b8b5
