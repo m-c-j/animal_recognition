@@ -80,7 +80,7 @@ python speciesnet_video_app.py
    - Inne pliki znajdujące się w tym folderze (np. pliki Excel, zdjęcia, dokumenty, podfoldery) są **automatycznie pomijane**.
 2. **Plik Excel (.xlsx):** ścieżka podpowiada się automatycznie jako `wyniki_speciesnet.xlsx` w folderze z filmami (możesz ją zmienić).
 3. **Parametry analizy:**
-   - Domyślne ustawienia (`Klatka co [sek]: 0.5`, `Min. pewność: 0.40`) są dobrane pod ok. 10-sekundowe filmy z małymi ssakami (~20 klatek na film).
+   - Domyślne ustawienia (`Klatka co [sek]: 0.5`, `Min. pewność: 0.75`) są dobrane pod ok. 10-sekundowe filmy z małymi ssakami (~20 klatek na film).
    - Przy bardzo szybkich przebiegach lub ciemnych nagraniach nocnych można obniżyć odstęp do `0.3` i pewność do `0.30`.
    - Przy bardzo dużej liczbie filmów na słabszym laptopie zwiększenie odstępu do `1.0` skróci czas analizy o połowę.
 4. Kliknij **▶ Rozpocznij analizę**. Podczas pierwszej analizy w historii programu model pobierze wagi AI (~300 MB), co chwilowo zatrzyma pasek postępu na 0%.
